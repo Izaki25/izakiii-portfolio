@@ -843,18 +843,19 @@ export default function HomePage() {
 
       {/* FOOTER */}
       <footer className="border-t border-[#26364B] bg-[#080C14]">
-        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-5 py-8 font-mono text-[11px] text-[#8998AC] sm:flex-row sm:items-center sm:px-8 lg:px-12">
-          <p>
-            © {new Date().getFullYear()} {PROFILE.name} ({PROFILE.username})
-          </p>
-          <a
-            href="#home"
-            className="text-[#7299C7] transition-colors hover:text-[#38BDF8]"
-          >
-            Back to top ↑
-          </a>
-        </div>
-      </footer>
+  <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-5 py-8 font-mono text-[11px] text-[#8998AC] sm:flex-row sm:items-center sm:px-8 lg:px-12">
+    <p>
+     Copyright 2026 Kenneth Ybañez Padilla (Izakiii)
+    </p>
+
+    <a
+      href="#home"
+      className="transition-colors hover:text-[#38BDF8]"
+    >
+      BACK TO TOP ↑
+    </a>
+  </div>
+</footer>
     </main>
   );
 }
