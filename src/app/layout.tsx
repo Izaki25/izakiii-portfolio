@@ -1,12 +1,11 @@
+import type { ReactNode } from "react";
+import type { Metadata } from "next";
 import "./globals.css";
 
-export const metadata = {
-  title: "Portfolio — BSIT & Systems Builder",
-  description:
-    "Single-page portfolio featuring StudyFlow, SQL Server trigger-based inventory system, and background in game concept & 3D assets.",
+export const metadata: Metadata = {
+  title: "Izakiii | Portfolio",
+  description: "Personal portfolio of Kenneth Ybañez Padilla",
 };
-
-import type { ReactNode } from "react";
 
 export default function RootLayout({
   children,
